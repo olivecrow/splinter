@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "splinter",
+  "displayName": "Splinter",
+  "version": "0.1.0-beta.1",
+  "description": "Isolated NTFS workspaces for parallel development and Unity Editors on Windows without copying your project.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check Splinter capabilities and prerequisites for this project",
+    "Create or resume an isolated Splinter workspace for parallel Unity work",
+    "Checkpoint, review, and apply or reclaim my active Splinter workspace"
+  ],
+  "author": {
+    "name": "olivecrow",
+    "url": "https://github.com/olivecrow"
+  },
+  "homepage": "https://github.com/olivecrow/splinter",
+  "repository": "https://github.com/olivecrow/splinter",
+  "license": "MIT",
+  "keywords": [
+    "splinter",
+    "unity",
+    "workspace",
+    "parallel",
+    "windows",
+    "winfsp"
+  ]
+}

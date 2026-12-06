@@ -95,6 +95,16 @@ pwsh ./scripts/splinter.ps1 workspace ensure --project $project --home $workspac
 
 When `workspace ensure` succeeds, use `data.workspace.path` for file edits and tool commands—never substitute the original path. Pass the same `--project`, `--home`, `--key`, and `--base` to resume the workspace later.
 
+### Optional: Install the Antigravity plugin
+
+To add the `splinter` skill (`/splinter`) and bundled documentation to Google Antigravity:
+
+```powershell
+agy plugin install https://github.com/olivecrow/splinter
+```
+
+Installing the plugin registers the skill and reference docs in `~/.gemini/config/plugins/splinter`. Keep your built Splinter source checkout (`scripts/splinter.ps1`) in a separate local directory rather than building inside the plugin folder, which is replaced on plugin updates.
+
 Next steps: [Setup & completion guide](docs/agent-start.md) · [Unity Editor workflow](docs/alpha-workspaces.md) · [Cross-workspace imports](docs/workspace-import.md) · [Agent CLI skill](skills/splinter/SKILL.md)
 
 ## Status and scope

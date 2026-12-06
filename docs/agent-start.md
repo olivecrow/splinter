@@ -2,7 +2,7 @@
 
 Use a workspace when a task needs independent execution. Work directly when the current project path is available and isolation is unnecessary. Use `scripts/splinter.ps1` from the source checkout for workspace operations. Follow the [agent skill](../skills/splinter/SKILL.md) for command discovery and handoff, and the [development CLI guide](development-cli.md) for diagnostics.
 
-For setup, reuse the existing CLI, project instructions, and common task home. Record the CLI path in the relevant project or user guidance and verify command and skill discovery separately. Preserve active task homes and their matching executables when changing setup.
+For setup, reuse the existing CLI, project instructions, and common task home. Record the CLI path in the relevant project or user guidance and verify command and skill discovery separately. For Google Antigravity, you can install the skill and bundled documentation with `agy plugin install https://github.com/olivecrow/splinter`, while still pointing commands at a separately built local source checkout (`scripts/splinter.ps1`) rather than building inside `~/.gemini/config/plugins/splinter`. Preserve active task homes and their matching executables when changing setup.
 
 ## Starting points by storage path
 

@@ -95,6 +95,16 @@ pwsh ./scripts/splinter.ps1 workspace ensure --project $project --home $workspac
 
 `workspace ensure`가 성공하면 파일 편집과 도구 실행 대상에 원본 경로 대신 반환된 `data.workspace.path`를 사용합니다. 나중에 작업을 재개할 때는 동일한 `--project`, `--home`, `--key`, `--base`를 그대로 전달하면 됩니다.
 
+### 선택 사항: Antigravity 플러그인 설치
+
+Google Antigravity에 `splinter` 스킬(`/splinter`)과 참조 문서를 추가하려면 다음 명령으로 설치할 수 있습니다.
+
+```powershell
+agy plugin install https://github.com/olivecrow/splinter
+```
+
+플러그인을 설치하면 스킬과 문서가 `~/.gemini/config/plugins/splinter`에 등록됩니다. 플러그인 설치 디렉터리는 업데이트 시 교체되므로, 실제 CLI(`scripts/splinter.ps1`)는 별도의 로컬 소스 체크아웃에서 빌드해 연결하세요.
+
 다음 단계: [시작 및 종료 안내](docs/agent-start.md) · [Unity Editor 워크플로](docs/alpha-workspaces.md) · [작업공간 간 가져오기](docs/workspace-import.md) · [에이전트 CLI 스킬](skills/splinter/SKILL.md)
 
 ## 현재 상태와 범위
